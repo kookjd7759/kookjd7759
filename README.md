@@ -73,13 +73,13 @@
   <tr>
     <td align="center" valign="middle" width="55%">
       <img
-        src="https://github-readme-stats-eight-theta.vercel.app/api?username=kookjd7759&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&cache_seconds=1000&v=1"
+        src="https://github-stats-extended.vercel.app/api?username=kookjd7759&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&cache_seconds=1000&v=1"
         alt="stats"
       />
     </td>
     <td align="center" valign="middle" width="45%">
       <img
-        src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=kookjd7759&layout=compact&langs_count=8&hide_border=true&cache_seconds=1000&v=1"
+        src="https://github-stats-extended.vercel.app/api/top-langs/?username=kookjd7759&layout=compact&langs_count=8&hide_border=true&cache_seconds=1000&v=1"
         alt="Top Langs"
       />
     </td>
@@ -91,7 +91,7 @@
   <tr>
     <td>
       <img
-        src="https://github-readme-activity-graph.vercel.app/graph?username=kookjd7759&bg_color=ffffff&color=000000&line=2ea043&area_color=2ea043&point=2ea043&area=true&custom_title=Contribution%20Graph"/>
+        src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=kookjd7759&bg_color=ffffff&color=000000&line=2ea043&area_color=2ea043&point=2ea043&area=true&custom_title=Contribution%20Graph"/>
     </td>
   </tr>
 </table>
