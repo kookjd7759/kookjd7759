@@ -239,7 +239,7 @@
     </a>
   </sub><br />
 
-- - **🖥️ 정보처리기사 (Engineer Information Processing)**  
+- **🖥️ 정보처리기사 (Engineer Information Processing)**  
   <sub>한국산업인력공단 (HRD Korea, Human Resources Development Service of Korea) · 2026.12.18</sub><br />
   <sub>
     <a href="https://github.com/user-attachments/assets/1ecb72a0-bc2b-4919-a2a1-7b1886b005e0">
