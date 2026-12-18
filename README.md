@@ -195,7 +195,7 @@
   </sub><br />
 
 
-### 🪪 Certificate (6)  
+### 🪪 Certificate (7)  
 - **🚗 1종 보통 운전 면허 (Class 1 Driver’s License)**  
   <sub>도로교통공단 (KoROAD, Korea Road Traffic Authority) · 2020.08.07</sub><br />
 
