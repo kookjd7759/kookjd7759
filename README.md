@@ -199,7 +199,7 @@
 - **🚗 1종 보통 운전 면허 (Class 1 Driver’s License)**  
   <sub>도로교통공단 (KoROAD, Korea Road Traffic Authority) · 2020.08.07</sub><br />
 
-- **💻 컴퓨터 활용능력 1급 (Computer Specialist in Spreadsheet & Database Level - 1)**  
+- **💻 컴퓨터활용능력 1급 (Computer Specialist in Spreadsheet & Database Level - 1)**  
   <sub>대한상공회의소 (KCCI, Korea Chamber of Commerce and Industry)· 2023.08.25</sub><br />
   <sub>
     <a href="https://github.com/user-attachments/assets/1a0ee88a-6552-4696-af62-7887502be844">
@@ -231,7 +231,7 @@
     </a>
   </sub><br />
 
-- **🖧 네트워크 관리사 2급 (Network Advisor Level - 2)**  
+- **🖧 네트워크관리사 2급 (Network Advisor Level - 2)**  
   <sub>한국정보통신자격협회 (ICQA, Information and Communications Qualifications Association) · 2026.03.17</sub><br />
   <sub>
     <a href="https://github.com/user-attachments/assets/f760f8d1-20c3-4bbd-bb5e-dea3f3feec87">
