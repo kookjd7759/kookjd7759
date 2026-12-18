@@ -239,6 +239,15 @@
     </a>
   </sub><br />
 
+- - **🖥️ 정보처리기사 (Engineer Information Processing)**  
+  <sub>한국산업인력공단 (HRD Korea, Human Resources Development Service of Korea) · 2026.12.18</sub><br />
+  <sub>
+    <a href="https://github.com/user-attachments/assets/1ecb72a0-bc2b-4919-a2a1-7b1886b005e0">
+      <img src="https://img.shields.io/badge/%F0%9F%A7%B7%20View%20Certificate-F5F5F3?style=flat&logoColor=black" alt="View Certificate" height="17"/>
+    </a>
+  </sub><br />
+
+
 ### 📜 Papers (2)  
 - **Remote control of terminal devices and IoT services using communication platform**  
   <sub>국동균, 한성수. (2022). 커뮤니케이션 플랫폼을 활용한 단말 기기 원격 제어 및 IoT 서비스. 한국정보처리학회 학술대회논문집, 29(2), 110-112.</sub>  
